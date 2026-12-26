@@ -22,8 +22,8 @@ Predicts whether a symbol's price will be higher 30 seconds from now, from its l
 - **Model:** LightGBM, Platt-calibrated so `prob_up` means how often "up" really
   happened at that score.
 
-On a week of real BTC, ETH and SOL bars the held-out AUC is about 0.525: a small edge
-over guessing, reported next to baselines in every run. See the main README.
+On two separate weeks of real BTC, ETH and SOL bars the held-out AUC was 0.525 and 0.551:
+a small edge over guessing, reported next to baselines in every run. See the main README.
 
 ## Tried and not adopted
 
